@@ -260,30 +260,6 @@ window = {
                                 tooltip = "[DeclareWarInteractionWindow.GetProtectVassalInteractionBreakdown]"
                             }
 
-                            hbox = {
-                                layoutpolicy_horizontal = expanding
-
-                                hbox = {
-                                    margin_right = 12
-
-                                    background = {
-                                        using = Background_Area
-                                    }
-
-                                    hbox_soldiers_and_quality_small = {
-                                        datacontext = "[DeclareWarInteractionWindow.GetDefenderTopLiegeCharacter]"
-                                        datacontext = "[CharacterItem.GetComposition]"
-                                        layoutpolicy_vertical = expanding
-                                    }
-
-                                    character_gold = {
-                                        datacontext = "[DeclareWarInteractionWindow.GetDefenderTopLiegeCharacter]"
-                                    }
-                                }
-
-                                expand = {}
-                            }
-
                             expand = {}
                         }
 
